@@ -1,0 +1,106 @@
+[
+  {
+    "itemType": "profile",
+    "sourceUrl": "https://www.snapchat.com/@cookingasmr",
+    "scrapedAt": "2026-12-09T20:15:40.348013Z",
+    "username": "cookingasmr",
+    "title": "Cooking ASMR",
+    "bio": "Daily cooking clips and ASMR food challenges.",
+    "category": 3,
+    "subcategory": 305,
+    "subcategoryLabel": "public-profile-subcategory-v3-publisher",
+    "websiteUrl": "https://example.com/cookingasmr",
+    "address": "Los Angeles, CA",
+    "profilePictureUrl": "https://cf-st.sc-cdn.net/aps/bolt/example-avatar.jpg",
+    "snapcodeImageUrl": "https://gcp.api.snapchat.com/snapcode/example",
+    "heroImageUrl": "https://cf-st.sc-cdn.net/d/example-hero.jpg",
+    "badge": "star",
+    "tier": 3,
+    "subscriberCount": 250000,
+    "hasStory": true,
+    "hasSpotlight": true,
+    "hasCuratedHighlights": true,
+    "hasLenses": false,
+    "businessProfileId": "823cc494-7a5a-405e-9cc9-c969eda6e163",
+    "hostUserId": "c3ebc43b-0c62-4db0-906f-21648c78cbff",
+    "creationTimestampMs": 1672150282605,
+    "createdAt": "2022-12-27T14:11:22.605000Z",
+    "lastUpdateTimestampMs": 1796845958664,
+    "lastUpdatedAt": "2026-12-09T19:52:38.664000Z",
+    "activeStory": {
+      "lastSnapId": "w-vEOwxiTbCQbyFkjHjL_wAAgdnlxcXlzZHZhAaJXbAAjAaJXa_5oAAAAAA",
+      "thumbnailUrl": "https://cf-st.sc-cdn.net/d/example-story-thumb.jpg",
+      "snapCount": 51,
+      "postedAtMs": 1796763025001
+    },
+    "storySnapIds": [
+      "w-vEOwxiTbCQbyFkjHjL_wAAgdnlxcXlzZHZhAaJXbAAjAaJXa_5oAAAAAA"
+    ],
+    "spotlightSnapIds": [
+      "W7_EDlXWTBiXAEEniNoMPwAAYYm9rZGJmaWN6AaJafkvaAaJafkuqAAAAAA"
+    ],
+    "highlights": [
+      {
+        "snapId": "W7_EDlXWTBiXAEEniNoMPwAAYYm9rZGJmaWN6AaJafkvaAaJafkuqAAAAAA",
+        "title": "#asmr #foodlovers #fyp #viralvideos #spotlight",
+        "description": "A man and woman enjoy a meal together, featuring spicy snacks and dumplings.",
+        "url": "https://www.snapchat.com/@cookingasmr/spotlight/W7_EDlXWTBiXAEEniNoMPwAAYYm9rZGJmaWN6AaJafkvaAaJafkuqAAAAAA",
+        "thumbnailUrl": "https://cf-st.sc-cdn.net/d/example-thumb.jpg",
+        "contentUrl": "https://cf-st.sc-cdn.net/d/example-video.mp4",
+        "hashtags": [
+          "asmr",
+          "foodlovers",
+          "spotlight"
+        ],
+        "keywords": [
+          "dumplings",
+          "snacks"
+        ]
+      }
+    ],
+    "parserMode": "rsc_app_router"
+  },
+  {
+    "itemType": "spotlight",
+    "sourceUrl": "https://www.snapchat.com/spotlight/W7_EDlXWTBiXAEEniNoMPwAAYYm9rZGJmaWN6AaJafkvaAaJafkuqAAAAAA",
+    "scrapedAt": "2026-12-09T20:15:44.166747Z",
+    "snapId": "W7_EDlXWTBiXAEEniNoMPwAAYYm9rZGJmaWN6AaJafkvaAaJafkuqAAAAAA",
+    "source": "profile_highlight",
+    "profileUsername": "cookingasmr",
+    "creator": {
+      "displayName": "Cooking ASMR",
+      "username": "cookingasmr",
+      "url": "https://www.snapchat.com/@cookingasmr",
+      "avatarUrl": "https://cf-st.sc-cdn.net/aps/bolt/example-avatar.jpg",
+      "hasBadge": true
+    },
+    "description": "A man and woman enjoy a meal together, featuring spicy snacks and dumplings.",
+    "transcript": "Let's try these spicy dumplings together.",
+    "relatedTopics": [
+      "Food",
+      "ASMR"
+    ],
+    "contextCards": [
+      {
+        "kind": "sound",
+        "title": "Original Sound",
+        "subtitle": "cookingasmr",
+        "thumbnailUrl": "https://cf-st.sc-cdn.net/d/example-sound.jpg"
+      }
+    ],
+    "commentsCount": 1,
+    "comments": [
+      {
+        "replyId": "reply-0001",
+        "snapId": "W7_EDlXWTBiXAEEniNoMPwAAYYm9rZGJmaWN6AaJafkvaAaJafkuqAAAAAA",
+        "replyText": "Those dumplings look amazing!",
+        "replyTimestampMs": 1765300000000,
+        "reactCounts": [],
+        "reportCount": 0,
+        "approvalState": 1,
+        "replyAttachments": []
+      }
+    ],
+    "upNextItems": []
+  }
+]

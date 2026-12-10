@@ -1,0 +1,145 @@
+{
+  "repository": {
+    "name": "snapchat-profiles-spotlight-scraper-python",
+    "description": "Python, JavaScript, and cURL examples for scraping public Snapchat profiles, account creation dates, Spotlight videos, transcripts, and paginated comments without login.",
+    "homepage": "https://apify.com/datascraperes/snapchat-public-profiles-spotlight?fpr=edudata",
+    "language": "Python",
+    "license": "MIT"
+  },
+  "actor": {
+    "displayName": "Snapchat Profiles, Spotlight & Comments (No Login)",
+    "id": "datascraperes/snapchat-public-profiles-spotlight",
+    "storeUrl": "https://apify.com/datascraperes/snapchat-public-profiles-spotlight",
+    "apiBaseUrl": "https://api.apify.com/v2/acts/datascraperes~snapchat-public-profiles-spotlight",
+    "description": "Extract public Snapchat profiles, account creation dates, Spotlight videos, transcripts, paginated comments, and up-next recommendations without login or cookies."
+  },
+  "affiliate": {
+    "enabled": true,
+    "parameter": "fpr=edudata",
+    "actorUrl": "https://apify.com/datascraperes/snapchat-public-profiles-spotlight?fpr=edudata",
+    "pricingUrl": "https://apify.com/pricing?fpr=edudata"
+  },
+  "platform": {
+    "apifyFreePlan": {
+      "monthlyPrepaidUsage": "$5",
+      "renewsMonthly": true,
+      "noCreditCardRequired": true,
+      "unusedCreditsExpire": true,
+      "sourceUrl": "https://apify.com/pricing?fpr=edudata"
+    }
+  },
+  "interfaces": {
+    "web": {
+      "enabled": true,
+      "inputTab": "Input",
+      "outputTab": "Dataset",
+      "runAction": "Start",
+      "primaryInput": "usernames",
+      "inputLabel": "Public profile usernames or URLs (optional)",
+      "inputSummary": "Enter one or more public Snapchat usernames or profile URLs, paste Spotlight video URLs/IDs, or enable automatic Spotlight feed discovery, then choose your output mode (all, profile, or spotlight).",
+      "exportFormats": [
+        "JSON",
+        "CSV",
+        "Excel"
+      ]
+    },
+    "api": {
+      "enabled": true,
+      "examples": [
+        "cURL",
+        "Python",
+        "JavaScript"
+      ]
+    }
+  },
+  "seo": {
+    "primaryKeyword": "snapchat profile spotlight scraper python",
+    "secondaryKeywords": [
+      "snapchat spotlight comments api",
+      "snapchat account age checker python",
+      "snapchat public profile export csv json"
+    ],
+    "topics": [
+      "snapchat",
+      "snapchat-scraper",
+      "spotlight",
+      "social-media-scraping",
+      "apify",
+      "python"
+    ],
+    "longTailIntents": [
+      "How to extract public Snapchat profiles and account creation dates to CSV in Python",
+      "How to collect Snapchat Spotlight transcripts and paginated comments via API",
+      "How to discover trending public Snapchat Spotlight videos without login"
+    ]
+  },
+  "content": {
+    "readmeSectionOrder": [
+      "What this repository helps you do",
+      "Example result",
+      "Run without code",
+      "Try it with Apify's free plan",
+      "Quick start for developers",
+      "Input example",
+      "Request examples",
+      "Output fields",
+      "Common use cases",
+      "Long-tail use-case sections",
+      "FAQ",
+      "Limits and pricing",
+      "Hosted version",
+      "Responsible use",
+      "Support"
+    ],
+    "exampleFiles": [
+      "examples/python/scrape_snapchat_profile.py",
+      "examples/python/batch_snapchat_spotlights.py",
+      "examples/python/export_snapchat_csv.py"
+    ],
+    "faqFile": "docs/faq.md"
+  },
+  "pricing": {
+    "summary": "Pay-per-event (PPE) billing on each saved public profile or Spotlight video with no start fee. Tiered rates: Free $2.00, Bronze $1.80, Silver $1.60, Gold $1.40 per 1,000 results.",
+    "unit": "one saved public profile or Spotlight video",
+    "price": "$2.00 per 1,000 results (Free tier); down to $1.40 per 1,000 results (Gold tier)"
+  },
+  "distribution": {
+    "githubUrl": "https://github.com/datacrawler-edu/snapchat-profiles-spotlight-scraper-python",
+    "actorToGithubUrl": "https://github.com/datacrawler-edu/snapchat-profiles-spotlight-scraper-python",
+    "githubToActorUrl": "https://apify.com/datascraperes/snapchat-public-profiles-spotlight?fpr=edudata",
+    "organizationHubUrl": "https://github.com/datacrawler-edu",
+    "firstRelease": {
+      "tag": "v0.1.0",
+      "title": "Initial public examples for Snapchat Profiles, Spotlight & Comments"
+    }
+  },
+  "examples": {
+    "inputFile": "data/sample-input.json",
+    "outputFile": "data/sample-output.json",
+    "csvFile": "data/sample-output.csv"
+  },
+  "measurement": {
+    "observationWindowDays": 30,
+    "githubSignals": [
+      "views",
+      "uniqueVisitors",
+      "clones",
+      "referrers",
+      "popularContent"
+    ],
+    "apifySignals": [
+      "users",
+      "runs",
+      "datasetItems",
+      "revenue"
+    ],
+    "searchChecks": [
+      "site:github.com/datacrawler-edu/snapchat-profiles-spotlight-scraper-python",
+      "snapchat profile spotlight scraper python snapchat-profiles-spotlight-scraper-python"
+    ]
+  },
+  "support": {
+    "issuesUrl": "https://github.com/datacrawler-edu/snapchat-profiles-spotlight-scraper-python/issues",
+    "actorSupportUrl": "https://apify.com/datascraperes/snapchat-public-profiles-spotlight?fpr=edudata"
+  }
+}

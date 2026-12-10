@@ -1,0 +1,16 @@
+{
+  "resultType": "all",
+  "usernames": [
+    "cookingasmr"
+  ],
+  "spotlightUrlsOrIds": [],
+  "maxItems": 5,
+  "bootstrapSpotlightFeed": false,
+  "maxBootstrapSpotlights": 3,
+  "enrichProfileSpotlights": true,
+  "includeComments": true,
+  "includeUpNext": false,
+  "includeCommentAuthorNames": false,
+  "maxSpotlightsPerProfile": 2,
+  "maxCommentsPerSpotlight": 5
+}
